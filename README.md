@@ -1,6 +1,6 @@
 # GTA-VI-PS5-Turkce-Yama-FPS-Unlock
 
-Destek olmak isterseniz: buymeacoffee.com/BlackBoxPS
+Destek olmak isterseniz: [buymeacoffee.com/BlackBoxPS](https://buymeacoffee.com/BlackBoxPS)
 İndir: https://github.com/D3ATHLY/GTA-VI-PS5-Turkce-Yama-FPS-Unlock/releases/latest/
 
 PS5 ve PS5 Pro için GTA VI Türkçe yama ve ps5-fpsunlocker-gta6.elf tek paket haline getirilmiştir.
